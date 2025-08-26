@@ -1,0 +1,33 @@
+<div class="profile-page">
+    <!-- Header banner -->
+    <div class="profile-banner">
+      <h2>Your Profile</h2>
+    </div>
+  
+    <!-- Profile card -->
+    <div class="profile-card">
+      <div class="profile-avatar">
+        <img src="assets/airline-avatar.png" alt="Profile Avatar" />
+      </div>
+  
+      <div class="profile-details">
+        <div class="detail-row">
+          <span class="label">User ID:</span>
+          <span class="value">{{ userId }}</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">Name:</span>
+          <span class="value">{{ userName }}</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">Role:</span>
+          <span class="value">{{ userRole }}</span>
+        </div>
+      </div>
+  
+      <div class="profile-actions">
+        <button class="logout-btn" (click)="logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+  
